@@ -5,7 +5,7 @@ go 1.26.1
 require (
 	github.com/alecthomas/chroma/v2 v2.27.0
 	github.com/microcosm-cc/bluemonday v1.0.27
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/yuin/goldmark/v2 v2.1.16
 	gopkg.in/yaml.v3 v3.0.1
 	modernc.org/sqlite v1.63.0
