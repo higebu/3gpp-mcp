@@ -61,7 +61,7 @@ timeout: 7200s
 
 steps:
   - id: clone
-    name: gcr.io/cloud-builders/git@sha256:0687840b726438648abe145e0e2413dc7ca660355689ae62108b49b3f63f6cd0
+    name: gcr.io/cloud-builders/git@sha256:24a9f05817570866930e7dc32a13c90e497d947396459683cbdf118b06cd2118
     args:
       - clone
       - --depth=1
