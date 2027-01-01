@@ -70,7 +70,7 @@ steps:
       - repo
 
   - id: build
-    name: gcr.io/cloud-builders/docker@sha256:0141d23845dcca94e67dad1edc3dab4feed7f880e55d10e5acf93545c5889fb0
+    name: gcr.io/cloud-builders/docker@sha256:7d9ef8c2ea5bdb26497e5cdf3eeab14d37cee133dc28aebbfcc661f057aea1e9
     dir: repo
     args:
       - build
@@ -81,7 +81,7 @@ steps:
       - .
 
   - id: push
-    name: gcr.io/cloud-builders/docker@sha256:0141d23845dcca94e67dad1edc3dab4feed7f880e55d10e5acf93545c5889fb0
+    name: gcr.io/cloud-builders/docker@sha256:7d9ef8c2ea5bdb26497e5cdf3eeab14d37cee133dc28aebbfcc661f057aea1e9
     args:
       - push
       - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_SERVICE}:rel${_RELEASE}${_MAX_RELEASE}
